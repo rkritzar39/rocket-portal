@@ -1,0 +1,17 @@
+window.PortalData={
+apps:[['MyUT','UT','Academics','#15315b','https://myut.utoledo.edu'],['Microsoft 365','M','Productivity','#d83b01','https://www.microsoft365.com'],['Outlook','O','Productivity','#0078d4','https://outlook.office.com'],['Teams','T','Productivity','#6264a7','https://teams.microsoft.com'],['OneDrive','1D','Productivity','#1687d9','https://onedrive.com'],['Carlson Library','CL','Academics','#0f6cbd','https://www.utoledo.edu/library/'],['Academic Calendar','AC','Academics','#107c10','https://www.utoledo.edu/offices/provost/calendar/'],['Handshake','H','Career','#e65f20','https://utoledo.joinhandshake.com'],['Rocket Dining','RD','Campus','#986f0b','https://www.utoledo.edu/mealplans/'],['Campus Map','MAP','Campus','#038387','https://www.utoledo.edu/campus/directions/pdfs/Main-Campus-Map.pdf']],
+courses:[
+{id:'MATH-1320',name:'College Algebra',instructor:'Dr. Maya Chen',schedule:'MW 9:00–10:15 AM',room:'Rocket Hall 1520',grade:92,progress:28,assignments:2,color:'#0f6cbd'},
+{id:'ENGL-1110',name:'College Composition I',instructor:'Prof. Jordan Reed',schedule:'MW 1:00–2:15 PM',room:'Memorial Field House 2100',grade:88,progress:31,assignments:1,color:'#107c10'},
+{id:'IT-1010',name:'Information Technology Foundations',instructor:'Prof. Alex Rivera',schedule:'TR 10:30–11:45 AM',room:'Nitschke Hall 1005',grade:95,progress:26,assignments:3,color:'#5c2d91'},
+{id:'PSY-1010',name:'Introduction to Psychology',instructor:'Dr. Taylor Brooks',schedule:'TR 2:00–3:15 PM',room:'University Hall 4010',grade:90,progress:29,assignments:1,color:'#c239b3'}],
+assignments:[
+{id:1,title:'Problem Set 3',course:'College Algebra',due:'2026-09-09',priority:'High',done:false},
+{id:2,title:'Personal Narrative Draft',course:'College Composition I',due:'2026-09-11',priority:'Medium',done:false},
+{id:3,title:'Hardware Lab Reflection',course:'IT Foundations',due:'2026-09-12',priority:'High',done:false},
+{id:4,title:'Chapter 4 Quiz',course:'Introduction to Psychology',due:'2026-09-14',priority:'Low',done:false}],
+events:[['2026-09-07','Labor Day — no classes','campus'],['2026-09-09','Problem Set 3 due','assignment'],['2026-09-11','Narrative draft due','assignment'],['2026-09-15','Psychology exam','exam'],['2026-09-18','Student organization fair','campus']],
+places:[['Carlson Library',22,30,'Study'],['Student Union',47,42,'Dining'],['Rocket Hall',72,68,'Classroom'],['Nitschke Hall',84,35,'Classroom'],['University Hall',36,18,'Classroom'],['West Ramp Garage',14,70,'Parking'],['Shuttle Stop — Student Union',53,51,'Shuttle'],['Quiet Study — Carlson 3F',26,26,'Study']],
+people:[['Dr. Maya Chen','Mathematics','maya.chen@utoledo.edu','Rocket Hall 301'],['Prof. Jordan Reed','English','jordan.reed@utoledo.edu','Field House 2140'],['Prof. Alex Rivera','Information Technology','alex.rivera@utoledo.edu','Nitschke 2020'],['Morgan Lewis','Academic Advisor','morgan.lewis@utoledo.edu','Rocket Hall 1200']],
+resources:[['Academic Advising','Plan classes and degree progress'],['Learning Enhancement Center','Tutoring and academic coaching'],['Writing Center','Feedback on writing projects'],['Accessibility Services','Accommodations and accessibility support'],['Counseling Center','Confidential mental-health support'],['Career Services','Resumes, internships, and Handshake'],['Student Health','Appointments and health resources'],['Financial Aid','Aid, scholarships, and billing guidance']]
+};
