@@ -1,6 +1,6 @@
 # Rocket Portal
 
-A static, no-authentication university student portal inspired by Microsoft 365 and Clever-style launchpads.
+A static, no-authentication university student portal inspired by Microsoft 365 and Clever-style launchpads.  
 
 ## GitHub Pages deployment
 
